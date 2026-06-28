@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="icon" href="https://fav.farm/%F0%9F%90%A7"/>
+    <link rel="stylesheet" href="styles.css">   
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Lightbox Viewer</title>
+  </head>
+
+  <body class="bg-yellow-50">
+    <h1 class="text-center font-mono text-4xl bg-blue-500">Wall paper gallery</h1>
+
+    <div class="gallery flex flex-col gap-4 justify-center items-center m-8 md:flex-row">
+      <img id="thumb-1" class="aspect-square object-cover w-full max-w-md cursor-pointer" src="https://cdn.freecodecamp.org/curriculum/labs/stonehenge-thumbnail.jpg" alt="stonehenge">
+      <img id="thumb-2" class="gallery-item aspect-square object-cover w-full max-w-md cursor-pointer" src="https://cdn.freecodecamp.org/curriculum/labs/storm-thumbnail.jpg" alt="storm art">
+      <img id="thumb-3" class="aspect-square object-cover w-full max-w-md cursor-pointer" src="https://cdn.freecodecamp.org/curriculum/labs/trees-thumbnail.jpg" alt="trees with sheeps">
+    </div>
+
+    <dialog class="w-full relative p-4 md:p-8 bg-transparent backdrop:bg-black/50 backdrop:backdrop-blur-sm m-auto overflow-y-hidden overflow-hidden border-none">
+      <button class="absolute top-0 right-0 text-white text-3xl md:text-5xl cursor-pointer" id="closing-btn">&times;</button> 
+      <div class="w-full p-2 md:p-10 flex justify-center items-center"> 
+         <img class="rounded-xl ring-1 ring-white/10 p-0 rounded w-full aspect-video md:max-w-screen-sm md:aspect-video shrink-0" src="" alt="">
+      </div>
+    </dialog>
+
+    <script src="index.js"></script>
+  </body>
+<footer class="text-center font-mono text-2xl bg-blue-500">
+  <p>All rights reserved. Coded by <a href="https://github.com/Alexandredark-glitch"><b>Fortunat Hitantsoa Alexandre</b></a></p>
+</footer>
+</html>
